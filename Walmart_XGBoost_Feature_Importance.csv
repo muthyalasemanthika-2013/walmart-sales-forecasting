@@ -1,0 +1,15 @@
+Feature,Importance
+Year,0.0066314014
+Fuel_Price,0.011873798
+Rolling_Mean_12,0.012928614
+Rolling_Mean_4,0.01821544
+CPI,0.020404154
+Sales_Lag_2,0.024945108
+Unemployment,0.03201314
+Temperature,0.0325061
+Holiday_Flag,0.035310503
+Sales_Lag_4,0.06064994
+Sales_Lag_12,0.07267947
+Sales_Lag_1,0.1350666
+Week,0.24501134
+Month,0.29176438
